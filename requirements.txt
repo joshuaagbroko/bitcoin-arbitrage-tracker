@@ -1,0 +1,24 @@
+# Core trading and data libraries
+ccxt
+pandas
+numpy
+
+# Async and threading support
+asyncio-throttle
+aiohttp
+
+# Configuration and environment
+python-dotenv
+
+# Logging and utilities
+colorama
+tabulate
+
+# Email notifications (optional)
+smtplib-ssl
+
+# Testing
+pytest
+pytest-asyncio
+
+setuptools>=60.9.0

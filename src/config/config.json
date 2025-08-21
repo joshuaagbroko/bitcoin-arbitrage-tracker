@@ -1,0 +1,51 @@
+{
+  "demo_mode": true,
+  "monitoring": {
+    "price_check_interval": 15,
+    "arbitrage_threshold": 0.3,
+    "trading_symbol": "BTC/USDT"
+  },
+  "exchanges": {
+    "binance": {
+      "enabled": true,
+      "name": "Binance",
+      "trading_fee": 0.001,
+      "withdrawal_fee": 0.0005
+    },
+    "kucoin": {
+      "enabled": true,
+      "name": "KuCoin",
+      "trading_fee": 0.001,
+      "withdrawal_fee": 0.0005
+    },
+    "coinbase": {
+      "enabled": true,
+      "name": "Coinbase Pro",
+      "trading_fee": 0.005,
+      "withdrawal_fee": 0.001
+    }
+  },
+  "credentials": {
+    "binance": {
+      "apiKey": "demo_binance_key_12345",
+      "secret": "demo_binance_secret_67890"
+    },
+    "kucoin": {
+      "apiKey": "demo_kucoin_key_12345",
+      "secret": "demo_kucoin_secret_67890",
+      "passphrase": "demo_kucoin_pass"
+    },
+    "coinbase": {
+      "apiKey": "demo_coinbase_key_12345",
+      "secret": "demo_coinbase_secret_67890",
+      "passphrase": "demo_coinbase_pass"
+    }
+  },
+  "alerts": {
+    "console_enabled": true,
+    "email_enabled": false
+  },
+  "logging": {
+    "level": "INFO"
+  }
+}
